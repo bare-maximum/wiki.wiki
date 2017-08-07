@@ -42,8 +42,6 @@ _(Version Control System, revision control)_
 - Can be used locally
 -> remote server not mandatory
 
-![arch image](images/git-arch.png)
-
 ---
 
 # Git tools
@@ -70,37 +68,19 @@ _(Version Control System, revision control)_
 
 ---
 
-# Git Workflow
-
-![Workflow graph](images/git-workflow.png)
-
-[Source](http://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
-
----
-
-# Git Revisions
-
-- Git stores snapshots of all edited files in commits
-
-![Revisions illustration](images/git-revisions.png)
-
-[Source](http://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
-
----
-
 # Git ignore
 
 Which files and changes should be tracked?
 
-`.gitignore` file contents in Eclipse java projects (example):
+`.gitignore` file is used to list files you dont wish to push to the repository
 
-![gitignore](images/gitignore.png)
-
-Contents in project above:
+Example:
 
     bin/
     .settings/
     .project
     .classpath
+
+    config/API_KEYS
 
 ---
