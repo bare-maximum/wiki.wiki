@@ -8,6 +8,7 @@
 ## Tips/Gotchas
 * in Javascript, the var keyword is always global scoped. The keywords let and const are block scoped.
 * functions as well as if statements, act as code blocks in Javascript.
+* child scope may access variables in the parent scope, but parent scope cannot access varibles in the child       scope.
 
 ## See Also
 * closures
