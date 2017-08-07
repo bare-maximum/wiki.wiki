@@ -58,7 +58,7 @@
 * [[Asynchronous ReST]]
 
 ### [[Databases]]
-* [[What does "ACID compliant" mean?]]
+* [[What does "ACID compliant" mean]]
 * [[Database transactions]]
 * [[Migrations]]
 * [[ORMs]]
@@ -71,7 +71,7 @@
     * [[SQLite]]
 
 * [[what is a "relational" database|what is a relational database]]
-* [[what's a B-Tree, and why does it matter for a database?|b-trees in databases]]
+* [[what's a B-Tree, and why does it matter for a database|b-trees in databases]]
 * [[Primary key vs foreign key]]
 * [[Schema design]]
     * [[normalization]]
@@ -84,7 +84,7 @@
 #### [[NoSQL databases]]
 * MongoDB
 	* [[why is Mongo useful, why it might suck]]
-	* [[what's a "document database"? how does it work?]]
+	* [[what's a "document database" how does it work]]
 	* [[aggregation pipeline]]
 	* [[Mongo indexing]]
 	* [[BSON]]
@@ -103,11 +103,11 @@
 * [[HDFS / HBase with Hadoop]]
 
 ### Browsers
-* [[What is the DOM]]?
-* [[How would you design the DOM, if you had to make it from scratch?|How would you design the DOM?]]
+* [[What is the DOM]]
+* [[How would you design the DOM, if you had to make it from scratch|How would you design the DOM]]
 * [[Outline how browsers keep your data secure]]
-* [[What is a virtual DOM?]]
-* [[What happens when you load a page?]]
+* [[What is a virtual DOM]]
+* [[What happens when you load a page]]
 	* [[Async vs. Defer]]
 	* [[Pagination and eager loading]]
 * [[Event handling and bubbling]]
@@ -127,20 +127,20 @@
 	* [[popular JS template engines]]
 	* [[interpolation|interpolation in templates]]
 	* [[control flow|control flow in templates]]
-* [[how is HTML rendered by the browser?]]
-* [[what is "reflow"?]]
+* [[how is HTML rendered by the browser]]
+* [[what is "reflow"]]
 * [[accessibility]]
 
 ### CSS
-* [[what does "cascading" mean?]]
-* [[how do you organize your stylesheets, and why?]]
+* [[what does "cascading" mean]]
+* [[how do you organize your stylesheets, and why]]
 * [[selectors]]
 	* [[native JS selectors]]
 	* [[jQuery selectors]]
 * [[computing specificity]]
 * [[pseudo-classes]]
 * [[box model]]
-* [[how does CSS help to make a responsive web app?]]
+* [[how does CSS help to make a responsive web app]]
 * [[CSS libraries]]
 	* [[Bootstrap]]
 	* [[Material-UI]]
@@ -150,8 +150,8 @@
 
 ### [[Server]]
 * Node
-	* [[what is a server?]]
-	* [[what is Node?]]
+	* [[what is a server]]
+	* [[what is Node]]
 	* [[Streams]]
 	* [[How does Node compare to other server-side technologies]]
 	* [[why Node is useful, why it might suck]]
@@ -167,30 +167,30 @@
 * jQuery
 * D3
 * React
-	* [[what is React?|what is React]]
+	* [[what is React|what is React]]
 	* [[compare React vs Angular]]
 	* [[Flux]] / [[Redux]]
 	* [[React Native]]
 	* [[JSX]]
 * Angular
-	* [[What Is Angular?|What Is Angular]]
+	* [[What Is Angular|What Is Angular]]
 	* [[Ionic]]
 	* [[compare React vs Angular]]
 	* [[Angular 1.x vs Angular 2]]
 	* [[Typescript]]
 * Backbone
-	* [[what is Backbone?]]
+	* [[what is Backbone]]
 	* [[why Backbone is useful, why it might suck]]
 * Ember
-	* [[what is Ember?]]
+	* [[what is Ember]]
 	* [[why Ember is useful, why it might suck]]
 
 ### Code management
 * git
 	* [[git basics]]
 	* [[git gotchas]]
-	* [[why do people refer to "the SHA-1"?]]
-	* [[merge vs rebase debate]]. where do you stand?
+	* [[why do people refer to "the SHA-1"]]
+	* [[merge vs rebase debate]]. where do you stand
 * [[GitHub]]
 
 ### Package management
@@ -218,7 +218,7 @@
 * [[pattern-matching]]
 * [[simplify then generalize]]
 * [[Base case]], then [[inductive reasoning]]
-* [[How to apply scientific method to programming?]]
+* [[How to apply scientific method to programming]]
 
 ### Programming paradigms
 * [[imperative vs. declarative]]
@@ -248,7 +248,7 @@
 * [[ReST]]
 	* [[HTTP "verbs"]]
 	* [[CRUD]]
-* [[what should you consider when you design an API?]]
+* [[what should you consider when you design an API]]
 * [[DRY]] (related to "single source of truth")
 * [[single-responsibility principle]]
 * [[idempotency]]
@@ -284,7 +284,7 @@
 * [[CDN]]
 * [[DDOS]]
 * [[standards/RFC's]]
-* [[what really happens when you upload a file?]]
+* [[what really happens when you upload a file]]
 
 ### Operationalizing / Productionizing your system
 * Scaling
@@ -312,7 +312,7 @@
 * Testing libraries
 	* [[selenium]]
 	* [[mocha, chai, etc]]
-		* [[can you use these on the fly]]? no harness or setup provided...
+		* [[can you use these on the fly]] no harness or setup provided...
 * [[Continuous integration]]
 	* [[online CI services]]
 	* [[Jenkins]]
@@ -358,17 +358,17 @@
 ### How computers work
 * [[Memory]]
 	* [[Speed of different data storage options]]
-	* [[What does the OS really do when your program instantiates an object?]]
+	* [[What does the OS really do when your program instantiates an object]]
 	* [[Memory management]]
-		* [[What does "swapping to disk" mean? Why would you care?]]
+		* [[What does "swapping to disk" mean Why would you care]]
 		* [[Garbage collecting]]
 	* [[Index / Search]]
 * Binary stuff
 	* [[Bit-twiddling]]
-	* [[What are "floating point errors"?]]
+	* [[What are "floating point errors"]]
 * [[Code interpretation and compilation]]
 * [[Call stacks]]
-	* [[What is a stack overflow?]]
+	* [[What is a stack overflow]]
 * [[common unix command line utilities]]
 * [[How does the internet work]]
-* [[What is the 'full stack'?]]
+* [[What is the 'full stack']]
