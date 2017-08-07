@@ -58,7 +58,7 @@
 * [[Asynchronous ReST]]
 
 ### [[Databases]]
-* [[What does "ACID compliant" mean]]
+* [[What does ACID compliant mean]]
 * [[Database transactions]]
 * [[Migrations]]
 * [[ORMs]]
@@ -70,7 +70,7 @@
     * [[Oracle]]
     * [[SQLite]]
 
-* [[what is a "relational" database|what is a relational database]]
+* [[what is a relational database|what is a relational database]]
 * [[what's a B-Tree, and why does it matter for a database|b-trees in databases]]
 * [[Primary key vs foreign key]]
 * [[Schema design]]
@@ -84,7 +84,7 @@
 #### [[NoSQL databases]]
 * MongoDB
 	* [[why is Mongo useful, why it might suck]]
-	* [[what's a "document database" how does it work]]
+	* [[what's a document database how does it work]]
 	* [[aggregation pipeline]]
 	* [[Mongo indexing]]
 	* [[BSON]]
@@ -128,11 +128,11 @@
 	* [[interpolation|interpolation in templates]]
 	* [[control flow|control flow in templates]]
 * [[how is HTML rendered by the browser]]
-* [[what is "reflow"]]
+* [[what is reflow]]
 * [[accessibility]]
 
 ### CSS
-* [[what does "cascading" mean]]
+* [[what does cascading mean]]
 * [[how do you organize your stylesheets, and why]]
 * [[selectors]]
 	* [[native JS selectors]]
@@ -189,7 +189,7 @@
 * git
 	* [[git basics]]
 	* [[git gotchas]]
-	* [[why do people refer to "the SHA-1"]]
+	* [[why do people refer to the SHA-1]]
 	* [[merge vs rebase debate]]. where do you stand
 * [[GitHub]]
 
@@ -214,7 +214,7 @@
 * [[problem decomposition]]
 * [[Case-based reasoning]]
 * [[Back-of-the-envelope]]
-* "[[examplify]]"
+* [[examplify]]
 * [[pattern-matching]]
 * [[simplify then generalize]]
 * [[Base case]], then [[inductive reasoning]]
@@ -238,7 +238,7 @@
 * [[Service-oriented architecture]]
 * [[Multi-tier architecture]]
 * [[MVC]]
-	* [[MV*]] (pronounced "MV-star")
+	* [[MV*]] (pronounced MV-star)
 * [[asynchronous programming]]
 	* [[callback hell]]
 	* [[multi-threading]]
@@ -246,16 +246,16 @@
 * [[Pub/sub|Publish subscribe]]
 * [[Middleware]]
 * [[ReST]]
-	* [[HTTP "verbs"]]
+	* [[HTTP verbs]]
 	* [[CRUD]]
 * [[what should you consider when you design an API]]
-* [[DRY]] (related to "single source of truth")
+* [[DRY]] (related to single source of truth)
 * [[single-responsibility principle]]
 * [[idempotency]]
 * [[loose coupling]] / [[separation of concerns]]
 	* [[cohesion versus coupling]]
 	* [[statelessness]]
-		* "[[shared-nothing]]" architecture
+		* [[shared-nothing]] architecture
 * [[abstraction]]
 * [[contracts (interfaces)|interfaces]] between components
 	* [[modules]]
@@ -360,12 +360,12 @@
 	* [[Speed of different data storage options]]
 	* [[What does the OS really do when your program instantiates an object]]
 	* [[Memory management]]
-		* [[What does "swapping to disk" mean Why would you care]]
+		* [[What does swapping to disk mean Why would you care]]
 		* [[Garbage collecting]]
 	* [[Index / Search]]
 * Binary stuff
 	* [[Bit-twiddling]]
-	* [[What are "floating point errors"]]
+	* [[What are floating point errors]]
 * [[Code interpretation and compilation]]
 * [[Call stacks]]
 	* [[What is a stack overflow]]
