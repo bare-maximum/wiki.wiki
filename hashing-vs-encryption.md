@@ -8,7 +8,7 @@
 
 ## When would you use both?
 * hashing should be used when storing passwords, the hash should be stored in your DB instead of the password, when the user attempts to login you hash the password they enter and compare the hashed value to the value in your db, this way if your db is compromised, no one has user passwords
-* encription should be used when transfering sensitive data over the internet that the end user must be able to see the original value of. 
+* encryption should be used when transfering sensitive data over the internet that the end user must be able to see the original value of. 
 
 
 ## Tips/Gotchas
