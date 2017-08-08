@@ -13,7 +13,8 @@
 
 # How does it work?
 
-* All in all, consists of a suite of protocols designed to establish a network of networks to provide a host with access to the Internet.
+* All in all, it's a suite of protocols designed to establish a network of networks to provide a host with access to the Internet.
+    * also _provides apps a way to deliver (and receive) an ordered and error-checked stream of information packets over the network_.
 * When a computer is connected to the internet directly, it's provided with a copy of the TCP/IP program - just like every other computer that gets or sends messages to/from you also has a copy.
 * Design such that each device in network has a unique "IP Address" (Internet Protocol) and each IP can communicate over up to 65535 different 'ports' for sending and recieving data to or from any other device. 
 * The TCP/IP 'port' can be thought of as a private two-way communications line where the port number is used to identify a unique connection between two devices. 
