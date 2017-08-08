@@ -2,26 +2,26 @@
 
 ## What are they?
 
-* `TCP/IP` - 
+* **TCP/IP** - 
     * stands for Transmission Control Protocol/Internet Protocol
     * suite of protocols used by devices to communicate over the Internet and most local networks.
-    * provides apps a way to deliver (and receive) an `ordered and error-checked stream` of information packets over the network.
+    * provides apps a way to deliver (and receive) an **ordered and error-checked stream** of information packets over the network.
 
-* `UDP` -
+* **UDP** -
     * stands for User Datagram Protocol
-    * used by apps to deliver a faster stream of information by `doing away with error-checking`
+    * used by apps to deliver a faster stream of information by **doing away with error-checking**
 
 
 ## What they have in common
 
-* protocols used for sending bits of data (`packets`) over the Internet
+* protocols used for sending bits of data (**packets**) over the Internet
 * packets sent to an IP address
 * most widely used protocols that work on top of IP
 
 ## How they're different
 
 * TCP/IP
-    * `Error Correction/Robustness`
+    * **Error Correction/Robustness**
     * All about reliability - packets tracked so no data is lost or corrupted in transit
     * Makes it so file downloads don't become corrupted even if there are network issues - if offline, computer gives up and user receives error about communication with remote host.
         * Orders packets by numbering them
@@ -29,12 +29,12 @@
         * it can resend packets to ensure recipient receives them if it doensn't get a correct response back originally
 
 * UDP
-    * `Speed/Reduced Overhead`
-    * `throws out all error-checking to avoid latency issues which slows things down`
+    * **Speed/Reduced Overhead**
+    * **throws out all error-checking to avoid latency issues which slows things down**
     * packets JUST sent to recipient - sender doesn't wait to make sure the recipient recevieved them
-        * if recip misses a few, the `packets are just lost - sender will not resend`
+        * if recip misses a few, the **packets are just lost - sender will not resend**
         * losing this back and forth overhead ensures devices can communicate more quickly
-    * used for instances where `speed` and `error correction isn't necessary`
+    * used for instances where **speed** and **error correction isn't necessary**
 
 
 ## Real-World Connections
