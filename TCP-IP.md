@@ -32,7 +32,7 @@
     * the IP Address is analogous to a telephone number and the port number would be analogous to a particular extension once the call has been answered.
 
 # Helpful Diagram
-<img src="https://3.bp.blogspot.com/-OPHBsOIcoU4/WNX6ahSP_OI/AAAAAAAAAGk/q64IVfijzyYb4z3KdVpSChDnDfzuvUG1gCLcB/s1600/protocols-and-the-tcpip-protocol-suite-5-638.jpg" />>
+<img src="https://3.bp.blogspot.com/-OPHBsOIcoU4/WNX6ahSP_OI/AAAAAAAAAGk/q64IVfijzyYb4z3KdVpSChDnDfzuvUG1gCLcB/s1600/protocols-and-the-tcpip-protocol-suite-5-638.jpg" />
 
 
 
