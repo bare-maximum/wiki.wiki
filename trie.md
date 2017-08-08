@@ -10,6 +10,7 @@
 * the third would have app, ant, and tre, 
 * etc
 * to add a word to a trie you'd go down the nodes assuming the next letter exists, or if not, you'd make it at whatever level
+* the end of a word has a flag or number associated with it, so the words ten and tennet could exist in the same trie
 
 
 ## Pros
