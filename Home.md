@@ -19,7 +19,7 @@
 * [[bind]] / [[currying]]
 * [[Best practices]]
     * [[Short-circuiting]]
-    * [[Switch / case]]
+    * [[Switch case]]
     * [[Ternary operator]]
     * [[Variables in for loops]]
     * [[Recursion call stacks]]
@@ -37,7 +37,7 @@
     * [[modules]]
     * [[transpiling]]
     * [[Lesser-known]]
-		* [[Maps / Sets]]
+		* [[Maps Sets]]
 		* [[Proxies]]
 		* [[Reflections]]
     * [[Augmented methods]]
@@ -90,7 +90,7 @@
 	* [[BSON]]
 * [[Memcache]]
 * Redis
-	* [[Serialized / Queued / Atomic transactions]]
+	* [[Serialized Queued Atomic transactions]]
 	* [[why is Redis useful, why it might suck]]
 	* [[the most-useful Redis data types|Redis data types]]
 	* [[the most-useful Redis operations|Redis operations]]
@@ -100,7 +100,7 @@
 * [[Cassandra]]
 * [[Riak]]
 * [[Neo4j]]
-* [[HDFS / HBase with Hadoop]]
+* [[HDFS HBase with Hadoop]]
 
 ### Browsers
 * [[What is the DOM]]
@@ -243,7 +243,7 @@
 	* [[callback hell]]
 	* [[multi-threading]]
 	* [[race condition]]
-* [[Pub/sub|Publish subscribe]]
+* [[Pub sub|Publish subscribe]]
 * [[Middleware]]
 * [[ReST]]
 	* [[HTTP verbs]]
@@ -265,7 +265,7 @@
 	* [[interface versus implementation]]
 
 ### Networking
-* [[TCP/IP]]
+* [[TCP IP]]
 * [[TCP vs. UDP]]
 * [[ports]]
 * [[socket]]
@@ -283,7 +283,7 @@
 * [[URI]]
 * [[CDN]]
 * [[DDOS]]
-* [[standards/RFC's]]
+* [[standards RFC's]]
 * [[what really happens when you upload a file]]
 
 ### Operationalizing / Productionizing your system
@@ -303,7 +303,7 @@
 * [[MVP]]
 
 ### Testing and writing testable code
-* [[Try / Catch]]
+* [[Try Catch]]
 * [[Debugging with Chrome Dev Tools]]
 * [[Black-box vs white-box]]
 * [[Regression testing]]
@@ -362,7 +362,7 @@
 	* [[Memory management]]
 		* [[What does swapping to disk mean Why would you care]]
 		* [[Garbage collecting]]
-	* [[Index / Search]]
+	* [[Index Search]]
 * Binary stuff
 	* [[Bit-twiddling]]
 	* [[What are floating point errors]]
