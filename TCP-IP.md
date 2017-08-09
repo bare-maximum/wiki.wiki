@@ -11,10 +11,10 @@
 * 1973 - new dev for system of interworking protocols for ARPAnet began. In early versions there was only ONE core protocol: TCP, which stood for Tramission Control Program (not what it currently stands for). This was the first version of the predecessor of modern TCP, revised and documented in RFC 675 in December 1974 - which is the Specification of Internet Transmission Control Program.
 *  The defense department network was opened up to research institutions and eventually the general public to create what is now the Internet.
 
-# How does it work?
+## How does it work?
 
 * All in all, it's a suite of protocols designed to establish a network of networks to provide a host with access to the Internet.
-    * also _provides apps a way to deliver (and receive) an ordered and error-checked stream of information packets over the network_.
+    * also **provides apps a way to deliver (and receive) an ordered and error-checked stream of information packets over the network**.
 * When a computer is connected to the internet directly, it's provided with a copy of the TCP/IP program - just like every other computer that gets or sends messages to/from you also has a copy.
 * Design such that each device in network has a unique "IP Address" (Internet Protocol) and each IP can communicate over up to 65535 different 'ports' for sending and recieving data to or from any other device. 
 * The TCP/IP 'port' can be thought of as a private two-way communications line where the port number is used to identify a unique connection between two devices. 
@@ -29,7 +29,7 @@
 * It's the primary protocol used on the Internet and the most popular networking protocol throughout the world and is therefore well supported by almost all computer systems and networking hardware.
 
 ## Real-World Analogy
-* Connections work in a manner similar to a telephone call where _someone has to initiate the connection_ by dialing the phone. On the other end, _someone has to be listening_ for calls and then pick up the line when a call comes in. 
+* Connections work in a manner similar to a telephone call where **someone has to initiate the connection** by dialing the phone. On the other end, **someone has to be listening** for calls and then pick up the line when a call comes in. 
     * the IP Address is analogous to a telephone number and the port number would be analogous to a particular extension once the call has been answered.
 
 # Helpful Diagram
