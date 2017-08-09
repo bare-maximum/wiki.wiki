@@ -353,7 +353,7 @@
 	* [[Insertion sort]]
 	* [[Quick sort]]
 	* [[Radix sort]]
-* [[Time and Space Complexity (Big O notation)]]
+* [[Time and Space Complexity Big O notation]]
 
 ### How computers work
 * [[Memory]]
