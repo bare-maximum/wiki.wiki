@@ -38,10 +38,6 @@
 
 
 ## Real-World Connections
-
-* Setting up port-forwarding on a router
-* Configuring firewall software
-
 * UDP - useful for live broadcasts and online games
     * no point in requesting old packets in game, character just may seem to jump across screen - game continuing without user
     * Ditching TCP’s error correction helps speed up the game connection and reduce latency.
