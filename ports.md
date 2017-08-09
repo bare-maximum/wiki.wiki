@@ -7,7 +7,7 @@
 * Identified for each address and protocol by a 16-bit number, commonly known as the **port number** which is the IP address in which the port is associated with and the type of transport protocol used for the communication.
     * **EXAMPLE** - an address may be "protocol: TCP, IP address: 1.2.3.4, port number: 80", which may be written 1.2.3.4:80 when the protocol is known from context.
 
-# How does it work?
+## How does it work?
 
 * Any networking process or device uses a specific network port to transmit and receive data.
     * it listens for incoming packets whose destination port matches that port number
@@ -21,7 +21,7 @@
 * Specific port numbers are assigned and recorded by the Internet Assigned Numbers Authority (IANA).
 
 
-# Helpful Diagram
+## Helpful Diagram
 <img src="http://cdn.ttgtmedia.com/ITKE/uploads/blogs.dir/58/files/2008/11/tcp.jpg" />
 
 
