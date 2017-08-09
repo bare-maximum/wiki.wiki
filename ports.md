@@ -6,6 +6,7 @@
 * simply - a hole in the processor address space where data can be sent and received from
 * Identified for each address and protocol by a 16-bit number, commonly known as the **port number** which is the IP address in which the port is associated with and the type of transport protocol used for the communication.
     * **EXAMPLE** - an address may be "protocol: TCP, IP address: 1.2.3.4, port number: 80", which may be written 1.2.3.4:80 when the protocol is known from context.
+* The purpose of ports is to differentiate multiple endpoints on a given network address. You could say that a port is a **virtualised endpoint**. This virtualisation makes multiple concurrent connections on a single network interface possible.
 
 ## How does it work?
 
