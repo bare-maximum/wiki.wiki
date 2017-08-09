@@ -16,14 +16,9 @@
 * RTCPeerConnection - which sets up audio/video calls
 * RTCDataChannel - allow browsers to share data via peer-to-peer
 
-## Tips/Gotchas
-
-* A connection is fully specified by the pair of sockets at the ends. A local socket may participate in many connections to different foreign sockets.
-
 ## Helpful Diagram
+
 <img src="http://centrumwindows.pl/wp-content/uploads/2014/10/2013-01-10-webrtc.jpg" />
-
-
 
 ## See also
 * Global IP Solutions (GIPS)
