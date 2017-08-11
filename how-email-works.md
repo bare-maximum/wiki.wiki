@@ -45,11 +45,7 @@
 
 ## Helpful Diagrams
 
-<img src="https://www.interserver.net/tips/wp-content/uploads/2016/08/Email-Working.png" />
-
-
-<img src="https://i2.wp.com/www.visiondesign.com/wp-content/uploads/2010/02/illustration-how-email-works.jpg?ssl=1" />
-
+<img src="https://www.interserver.net/tips/wp-content/uploads/2016/08/Email-Working.png" /><img src="https://i2.wp.com/www.visiondesign.com/wp-content/uploads/2010/02/illustration-how-email-works.jpg?ssl=1" />
 ## See also
 * IMAP
 * POP
