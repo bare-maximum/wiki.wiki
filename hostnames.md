@@ -6,7 +6,7 @@
 * used to identify the device in various forms of electronic communication, such as World Wide Web
 * may be simple names consisting of a single word or phrase, or they may be structured
  
-* Background
+## Background
 
 * With the advent of the Internet, the requirements for enabling computers to communicate with each other on a network included the concept of the **hostname**. 
 * began as a simple string of alphanumeric characters (and possibly a hyphen) and has evolved to its current definition, where 
