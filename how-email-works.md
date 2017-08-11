@@ -43,7 +43,9 @@
         * IMAP also supports an offline mode - changes are synched with the server the next time you’re online. 
         * Issues - storage and bandwidth
 
-## Helpful Diagram
+## Helpful Diagrams
+
+<img src="https://www.interserver.net/tips/wp-content/uploads/2016/08/Email-Working.png" />
 <img src="https://i2.wp.com/www.visiondesign.com/wp-content/uploads/2010/02/illustration-how-email-works.jpg?ssl=1" />
 
 ## See also
