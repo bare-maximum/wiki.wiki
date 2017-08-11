@@ -5,6 +5,8 @@
 * you could only send messages to other users on the same system up until 1971.
 * Ray Tomlinson sent the first email by addressing a user on another system using the ‘@’ symbol. 
 
+## How it works
+
 1. sender composes message using the email client on their computer.
 2. When user sends the message, email text and attachments are uploaded to **SMTP (Simple Mail Transfer Protocol) server** as outgoing mail.
 3. All outgoing messages wait in the outgoing mail queue while the **SMTP server communicates with the DNS (Domain Name Server)** to **find out where the recipient’s email server is located**. 
