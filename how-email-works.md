@@ -11,6 +11,8 @@
 4. If the SMTP server finds the recipient’s email server, it will transfer the message and attachments. If the recipient’s server can’t be found, the sender will get a **“Mail Failure”** notification in their inbox.
 5. The next time the recipient clicks “Send & Receive,” their **email client will download all new messages from their own email server**. 
 
+* target domain’s mail exchange server is referred to as an **MTA, or Mail Transfer Agent** - it fetches the mail using a client that works via **POP** or **IMAP**.
+
 ## POP vs. IMAP
 
 ### POP
@@ -46,3 +48,4 @@
 * IMAP
 * POP
 * SMTP Server
+* MTA
